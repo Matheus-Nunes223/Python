@@ -1,0 +1,6 @@
+-->A função upper() deixa todos os caracteres de uma string maiusculos: nome = 'Matheus', print(nome.upper())
+-->A função lower() deixa todos os caracteres de uma string minusculos: nome = 'Matheus', print(nome.lower())
+-->A função strip() retira espaços em branco antes e depois das palavras que compõem a string: nome = "   Matheus   ", print(nome.strip())
+-->Da pra concatenar strings com texto: nome = "Matheus", print(nome + 'esse é o meu nome')
+-->\n funciona como quebra de linha, ou seja, pula uma linha quando colocado no codigo: print("O meu nome é\n" + nome)
+-->\t adiciona um tab no começo das strings--> print('\t' + nome + 'é o meu nome')

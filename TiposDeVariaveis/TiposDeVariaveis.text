@@ -1,0 +1,42 @@
+Python
+Variáveis
+
+→ Entrada: Dados que o usuário envia ao programa
+→ Saída: Dados mostrados ao usuário após o processamento do programa
+→ Variáveis = containers de dados (guardam dados)
+
+↳ Definindo variáveis de diferentes tipos:
+
+↳ int: basta atribuir um valor sem casas decimais a uma variável
+↳ idade = 25, número = 40, caso = 35
+
+↳ float: para definir um float escrevemos o número com ponto decimal
+↳ preço = 18.90, temperatura = -3.5, área = 10.5
+
+↳ Complex: usar notação literal ou função complex(real, imag)
+↳ notação: z = 2+5j, função: z = complex(2, 5)
+
+↳ String: basta colocar o texto entre aspas simples
+↳ nome = 'Ana', sobrenome = 'Silva', fala = 'Ele disse oi'
+
+↳ Bool: atribui diretamente True ou False
+↳ ativo = True, erro = False
+
+→ Ler dados do usuário: variável = tipo(input("Mensagem"))
+↳ exemplo int: idade = int(input("Digite a sua idade"))
+↳ exemplo string: nome = input("Digite o seu nome")
+
+→ Concatenação de Strings:
+↳ nome = 'Matheus'
+↳ sobrenome = 'Nunes'
+↳ print(nome + sobrenome)
+↳ concatenação
+
+→ Função capitalize: coloca o primeiro caractere de uma string como maiúsculo.
+→ nome = 'matheus' → print(nome.capitalize())
+
+->Print com diversas variaveis:
+nome='Matheus'
+idade = 19
+print(f'Meu nome é {nome}.Minha idade é {idade})
+da pra usar a função capitalize nesse caso: {nome.capitalize()}
