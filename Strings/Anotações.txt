@@ -4,3 +4,21 @@
 -->Da pra concatenar strings com texto: nome = "Matheus", print(nome + 'esse é o meu nome')
 -->\n funciona como quebra de linha, ou seja, pula uma linha quando colocado no codigo: print("O meu nome é\n" + nome)
 -->\t adiciona um tab no começo das strings--> print('\t' + nome + 'é o meu nome')
+-->Interpolação em strings: nome = 'Matheus', sobrenome = 'Nunes'-->print('Meu nome é {} {}' .format(nome,sobrenome))
+-->Em Python, format() serve principalmente como um método de strings (str.format()) para inserir e formatar valores dentro de um texto usando chaves {} como marcadores de posição.
+-->Exemplo com float: valor = 547.58 print('O valor é R$ {valor:.1f}'.format(valor = valor))-->Aqui a parta .1f indica que queremos apenas uma casa decimal apos a virgula e que a variavél é do tipo float
+-->A f-string (formatted string literal) em Python serve para inserir variáveis, expressões e formatações diretamente dentro de um texto de forma simples, legível e rápida. Basta colocar a letra f (ou F) antes das aspas e usar chaves {} onde quiser colocar um valor.
+-->Exemplo: titulo:'Monitor Gamer' polegadas = 27-->print(f'Nome do produto {titulo} e Tamanho{polegadas})
+-->Formatadores especiais:Se eu fizer um print da seguinte forma: print(f'Produto{titulo.upper(): *^10}) A saida vai ser a seguinte: *****MONITOR GAMER*****
+-->Nos exemplo acima o * é o caracter de preenchimento, ele preenche os espaços antes e depois da string. O ^ serve para centralizar a minha string no meio desses preenchimentos, se fosse o sinal de < a string ficaria no começo
+o - coloca a string no final
+-->Função replace(): pega um caracter e substitui por outro.Exemplo: print('T,exto, c,o,m vá,ria,s v,ír,g, ulas'.replace(',', ' '))-->substitui as virgulas por nada, ou seja, a saida fica: Texto com várias vírgulas
+-->Função count(): conta a quantidade de ocorrencias do parametro que passamos pra ela: print('Texto teste para função count'.count('e'))-->Saida = 3
+-->Função center(): centraliza o texto. Exemplo: print('Texto Centralizado',center(50,'*'))
+-->Função index(): indica a posição da primeira ocorrência daquele caracter.Exemplo: print('Avião?'.index('ã'))
+-->Função isnumeric(): Testa todos os caracteres de uma string para verificar se são numéricos ou não: print('Alfanumerico'.isnumeric())
+-->Função split(): Quebra a string em um determinado local determinado pelo parâmetro.Exemplo:print('Teste de quebra de strings com split'.split(' '))-->Nesse caso quebra a string toda vez que tiver um espaço
+-->Função title(): Torna o primeira caracter de cada palavra da string e transforma em maiusculo.Exemplo: print('este é um titulo'.title())
+--.Função capitalize(): Torna o primeiro caracter da primeira palavra da strng maiusculo.Exemplo:print('este é um titulo'.capitalize())
+-->Função zfil(): Completa com zeros a esquerda strings que são numericas.Exemplo: print('585'.zfill(5))
+-->Função len(): Retorna o tamanho da string
