@@ -1,0 +1,19 @@
+-->Tipos numericos são divididos em inteiros, decimais e complexos
+-->Somar dois numeros-->print(numero1 + numero 2)
+-->Subtrair dois numeros-->print(numero1 - numero2)
+-->Multiplicar dois numeros-->print(numero1 * numero2)
+-->Dividir dois numeros-->print(numero 1 / numero2)
+-->Mais de uma operação--> print(numero3 * (numero1 + numero2))
+-->Pegar o modulo(resto da divisão)-->print(numero1 % numero2)
+-->Exponenciação(eleva o numero a um determinado expoente)-->print(numero1 ** 3)-->Eleva o numero 1 a três
+-->Operador de divisão arredondada-->print(numero1 // 5)
+-->Função str()-->Cria uma string a partir de um dado.Exemplo: idade = 19, print('Parabéns Matheus pelos seus' + idade + 'anos de vida') Não é possivel fazer isso, a concatenação so pode ocorrer entre strings, uma solução
+seria fazer da seguinte forma: print('Parabéns Matheus pelos seus' + str(idade) + 'anos de vida')
+-->A função int() transforma strings em tipos numericos int.Exemplo: pontuação = '10', pontuação_int = int(pontuação), print(pontuação_int)
+-->Função type() verifica a tipagem daquele dado, ou seja, verifica se é um int, string, float, etc
+-->Função float() serve para inicializar numeros decimais no python, compreende quando uma string é passada nela, exemplo: pontuação = '5.5' pontuação_float = float(pontuação)
+-->FUnção abs(): A função abs() em Python é uma função nativa (built-in) que retorna o valor absoluto (ou módulo) de um número
+-->Função round(): Arredonda numeros--> round(3,141592,2)--. Arredonda o número com duas casas decimais
+-->Função pow(): Função de eponenciação-->pow(10,2) retorna 100
+-->Importar bibliotecas para uso no codigo: usar import e o nome da biblioteca, exemplo: import math, importa a biblioteca math para o codigo
+-->
